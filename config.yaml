@@ -1,0 +1,4 @@
+model: gemini-2.5-flash
+input_price_per_million_tokens: 0.15
+prompt_path: input.txt
+eml_path: example.eml
